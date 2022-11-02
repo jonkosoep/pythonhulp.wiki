@@ -1,6 +1,17 @@
 Welcome to the python hulp wiki!
 
 
+# For loops
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  print(x) 
+
+uitkomst 
+`apple
+banana
+cherry`
+
+
 Opdracht 1
 Wat is de output van het volgende programma?
 prnt("Wat is je geboortedatum?")
