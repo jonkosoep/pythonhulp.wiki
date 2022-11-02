@@ -11,7 +11,7 @@ uitkomst
 banana
 cherry`
 
-
+# Handige links!
 Opdracht 1
 Wat is de output van het volgende programma?
 prnt("Wat is je geboortedatum?")
